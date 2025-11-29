@@ -1,0 +1,18 @@
+# Compiled executable
+ferry_cross
+
+# Object files
+*.o
+
+# PDF files
+*.pdf
+
+# Editor backup files
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
